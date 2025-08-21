@@ -1,0 +1,14 @@
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\bin\Debug\net9.0\Assignment 01 Linq.exe
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\bin\Debug\net9.0\Assignment 01 Linq.deps.json
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\bin\Debug\net9.0\Assignment 01 Linq.runtimeconfig.json
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\bin\Debug\net9.0\Assignment 01 Linq.dll
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\bin\Debug\net9.0\Assignment 01 Linq.pdb
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.AssemblyInfoInputs.cache
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.AssemblyInfo.cs
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.csproj.CoreCompileInputs.cache
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.dll
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\refint\Assignment 01 Linq.dll
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.pdb
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\Assignment 01 Linq.genruntimeconfig.cache
+E:\Route (FullStack .Net)\C#\C# Tasks\Assignment 01 Linq\Assignment 01 Linq\obj\Debug\net9.0\ref\Assignment 01 Linq.dll
